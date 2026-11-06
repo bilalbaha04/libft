@@ -6,7 +6,7 @@
 /*   By: bbaha <bbaha@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 03:43:04 by bbaha             #+#    #+#             */
-/*   Updated: 2026/11/02 05:45:39 by bbaha            ###   ########.fr       */
+/*   Updated: 2026/11/06 04:36:07 by bbaha            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,8 +18,6 @@ size_t	ft_strlcat(char *dst, const char *src, size_t dstsize)
 	size_t	j;
 	size_t	k;
 
-	if (!src || !dst)
-		return (0);
 	i = 0;
 	while (src[i])
 		i++;

@@ -6,7 +6,7 @@
 /*   By: bbaha <bbaha@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 01:58:25 by bbaha             #+#    #+#             */
-/*   Updated: 2026/11/02 05:35:11 by bbaha            ###   ########.fr       */
+/*   Updated: 2026/11/06 04:21:37 by bbaha            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,8 +17,6 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t dstsize)
 	size_t	i;
 	size_t	j;
 
-	if (!src || !dst)
-		return (0);
 	j = 0;
 	while (src[j])
 		j++;

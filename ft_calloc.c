@@ -6,7 +6,7 @@
 /*   By: bbaha <bbaha@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/21 02:36:18 by bbaha             #+#    #+#             */
-/*   Updated: 2026/11/02 05:32:24 by bbaha            ###   ########.fr       */
+/*   Updated: 2026/11/06 03:01:03 by bbaha            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,11 +16,11 @@ void	*ft_calloc(size_t count, size_t size)
 {
 	void	*p;
 
-	if (size != 0 && count > SIZE_MAX / size)
-		return (0);
+	if (size != 0 && (count * size) / size != count)
+		return (NULL);
 	p = malloc(count * size);
-	if (p == 0)
-		return (0);
+	if (p == NULL)
+		return (NULL);
 	ft_bzero(p, size * count);
 	return (p);
 }
