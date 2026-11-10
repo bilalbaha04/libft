@@ -6,7 +6,7 @@
 /*   By: bbaha <bbaha@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/29 18:47:59 by bbaha             #+#    #+#             */
-/*   Updated: 2026/11/02 05:32:55 by bbaha            ###   ########.fr       */
+/*   Updated: 2026/11/10 00:57:01 by bbaha            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,5 +27,4 @@ void	ft_lstadd_back(t_list **lst, t_list *new)
 	while (tempo->next)
 		tempo = tempo->next;
 	tempo->next = new;
-	new->next = 0;
 }

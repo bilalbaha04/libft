@@ -6,7 +6,7 @@
 /*   By: bbaha <bbaha@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 05:34:10 by bbaha             #+#    #+#             */
-/*   Updated: 2026/11/06 01:56:12 by bbaha            ###   ########.fr       */
+/*   Updated: 2026/11/10 00:38:42 by bbaha            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,8 +18,8 @@ void	*ft_memmove(void *dst, const void *src, size_t len)
 	unsigned char	*dstt;
 	unsigned char	*srcc;
 
-	if (!dst && !src)
-		return (NULL);
+	if (dst == src || len == 0)
+		return (dst);
 	dstt = (unsigned char *)dst;
 	srcc = (unsigned char *)src;
 	i = 0;

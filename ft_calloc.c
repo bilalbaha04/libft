@@ -6,21 +6,23 @@
 /*   By: bbaha <bbaha@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/21 02:36:18 by bbaha             #+#    #+#             */
-/*   Updated: 2026/11/06 03:01:03 by bbaha            ###   ########.fr       */
+/*   Updated: 2026/11/10 03:38:45 by bbaha            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	*ft_calloc(size_t count, size_t size)
+void	*ft_calloc(size_t nmemb, size_t size)
 {
 	void	*p;
 
-	if (size != 0 && (count * size) / size != count)
+	if (nmemb == 0 || size == 0)
+		return (malloc(1));
+	if (size != 0 && (nmemb * size) / nmemb != size)
 		return (NULL);
-	p = malloc(count * size);
+	p = malloc(nmemb * size);
 	if (p == NULL)
 		return (NULL);
-	ft_bzero(p, size * count);
+	ft_bzero(p, size * nmemb);
 	return (p);
 }

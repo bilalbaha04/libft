@@ -14,27 +14,25 @@ SRC = ft_atoi.c ft_lstadd_back.c ft_memchr.c ft_split.c ft_strncmp.c \
       ft_isprint.c ft_lstnew.c ft_putnbr_fd.c ft_strlen.c \
       ft_itoa.c ft_lstsize.c ft_putstr_fd.c ft_strmapi.c
 
-OBJ = $(patsubst %.c,%.o,$(SRC))
+OBJ = $(SRC:.c=.o)
 
-.PHONY: all clean fclean re
 
 all: $(NAME)
-
-so:
-	$(CC) -nostartfiles -fPIC $(CFLAGS) -c $(SRC)
-	$(CC) -nostartfiles -shared -o libft.so $(OBJ)
 
 $(NAME): $(OBJ)
 	$(AR) $(ARFLAGS) $(NAME) $(OBJ)
 
-%.o: %.c
+%.o: %.c libft.h
 	$(CC) $(CFLAGS) -c $< -o $@
 
 
 clean:
 	rm -f $(OBJ)
 
-fclean:
-	rm -f $(NAME) $(OBJ)
+fclean: clean
+	rm -f $(NAME) 
 
-re: fclean all
+re: fclean all 
+
+.PHONY: all clean fclean re
+
