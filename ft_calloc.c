@@ -18,7 +18,7 @@ void	*ft_calloc(size_t nmemb, size_t size)
 
 	if (nmemb == 0 || size == 0)
 		return (malloc(1));
-	if (size != 0 && (nmemb * size) / nmemb != size)
+	if ((nmemb * size) / nmemb != size)
 		return (NULL);
 	p = malloc(nmemb * size);
 	if (p == NULL)
