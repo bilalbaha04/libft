@@ -1,6 +1,8 @@
 *This project has been created as part of the 42 curriculum by bbaha.*
 
 # Libft
+<img width="125" height="125" alt="Screenshot from 2026-11-26 17-00-11" src="https://github.com/user-attachments/assets/65d05885-56ba-462e-993e-017b7850d158" />
+
 
 ## Description
 
