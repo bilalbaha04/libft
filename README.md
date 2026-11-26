@@ -3,7 +3,7 @@
 # Libft
 <img width="125" height="125" alt="libft" src="https://github.com/user-attachments/assets/25f1bfb0-f723-4866-96ea-c655807e0080" />
 
-## Validated Projects
+## The project is validated!
 
 
 
