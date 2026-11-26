@@ -1,11 +1,12 @@
-*This project has been created as part of the 42 curriculum by bbaha.*
 
+*This project has been created as part of the 42 curriculum by bbaha.*
 # Libft
+<img width="125" height="125" alt="libft" src="https://github.com/user-attachments/assets/25f1bfb0-f723-4866-96ea-c655807e0080" />
+
 ## Validated Projects
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/bilalbaha04/projects-stickers/main/libft.svg" width="160" alt="libft validated" />
-</div>
+
+
 
 <img width="125" height="125" alt="Screenshot from 2026-11-26 17-00-11" src="https://github.com/user-attachments/assets/65d05885-56ba-462e-993e-017b7850d158" />
 
